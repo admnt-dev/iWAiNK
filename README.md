@@ -2,6 +2,22 @@
 
 iWAiNK is a Mobile-first parody vehicle scanner web app built with **React + TypeScript + Vite + Tailwind CSS**. Inspired by stylized in-game HUD overlays — contains **no** Rockstar Games logos, trademarks, or copyrighted GTA assets.
 
+## Live App
+**[Open iWAiNK](https://admnt-dev.github.io/iWAiNK/)** *(works on Web & Android)*
+
+## How to Scan Real Vehicles (Cars, Bikes, Trucks)
+iWAiNK starts in **`MOCK` mode** (5 offline sample presets) so anyone can preview the HUD right away. To scan **any real vehicle**:
+
+1. Get a free API key from [Google AI Studio](https://aistudio.google.com/apikey)
+2. Open the **Settings** tab in iWAiNK
+3. Switch **Scan Mode** from `MOCK` to **`GEMINI_API`**
+4. Paste your key into **Gemini API Key** *(stored only in your browser's `localStorage` — never uploaded to GitHub)*
+5. Set **Model ID** to **`gemini-3.5-flash-lite`** *(recommended — fast, abt 1–3s for a scan)*
+   - `gemini-4-hydrogen` works too, just slower (20–40s) due to extra reasoning
+6. Go back to **Scanner** and tap **`WAiNK IT`**
+
+> **Tip:** Keep **Google Search grounding** `OFF` for the fastest scans; turn it `ON` if you want web-grounded pricing checks (slightly slower).
+
 ## Features
 - **Works on any car** in `GEMINI_API` mode (live camera or uploaded photo), plus 5 instant offline presets in `MOCK` mode (`TACI RAGNO`, GR Supra, Civic, 911, F-150)
 - **Live Camera Viewfinder** (`getUserMedia`) with desktop/offline **Upload Photo** fallback
