@@ -212,7 +212,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({ settings, onChange }
             <span>Parody & Telemetry Disclaimer</span>
           </div>
           <p>
-            WAiNK is an independent fan/parody UI built for educational and entertainment purposes. It contains no
+            iWAiNK is an independent fan/parody UI built for educational and entertainment purposes. It contains no
             Rockstar Games logos, trademarks, or copyrighted assets.
           </p>
           <p>

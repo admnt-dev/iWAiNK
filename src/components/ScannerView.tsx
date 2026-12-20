@@ -211,7 +211,7 @@ export const ScannerView: React.FC<ScannerViewProps> = ({
             }`}
           />
           <span className="font-hud text-[15px] tracking-[0.12em] font-bold uppercase text-white">
-            WAiNK<span className="text-amber-300">.HUD</span>
+            <span className="normal-case">i</span>WAiNK<span className="text-amber-300">.HUD</span>
           </span>
           <span className="text-[10px] font-mono text-zinc-300 px-1.5 py-0.5 rounded bg-white/10">
             {settings.mode}
