@@ -1,6 +1,6 @@
 # iWAiNK
 
-Mobile-first fan/parody vehicle scanner web app built with **React + TypeScript + Vite + Tailwind CSS**. Inspired by stylized in-game HUD overlays — contains **no** Rockstar Games logos, trademarks, or copyrighted GTA assets.
+iWAiNK is a Mobile-first parody vehicle scanner web app built with **React + TypeScript + Vite + Tailwind CSS**. Inspired by stylized in-game HUD overlays — contains **no** Rockstar Games logos, trademarks, or copyrighted GTA assets.
 
 ## Features
 - **Works on any car** in `GEMINI_API` mode (live camera or uploaded photo), plus 5 instant offline presets in `MOCK` mode (`TACI RAGNO`, GR Supra, Civic, 911, F-150)
@@ -23,15 +23,7 @@ cp .env.example .env
 npm install
 npm run dev
 ```
-Open the URL shown in your terminal (usually `http://localhost:5173`).
 
-## Host on the Web (Free)
-Because it's a static Vite app, anyone can deploy it in a minute on **Vercel** or **Netlify**:
-1. Import `admnt-dev/iWAiNK`
-2. Build command: `npm run build`
-3. Output directory: `dist`
-
-*(Optional: set `VITE_SCAN_PROXY_URL` or `VITE_GEMINI_API_KEY` as environment variables if you want `GEMINI_API` mode preconfigured.)*
 
 ## Use on Android
 - **Easiest (Recommended):** Open the deployed **HTTPS** link in Chrome on Android (mobile browsers require **HTTPS** for live camera access). Tap **⋮ → Add to Home screen** to launch it full-screen like an app.
