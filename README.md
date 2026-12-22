@@ -4,7 +4,7 @@ sukayan is a Mobile-first parody vehicle scanner web app built with **React + Ty
 
 ## Live App
 
-**[Open sukyan](https://www.google.com/search?q=https://admnt-dev.github.io/sukayan/)** *(works on Web & Android)*
+**[Open sukyan](https://www.google.com/search?q=https://admnt-dev.github.io/iWAiNK/)** *(works on Web & Android)*
 
 ## How to Scan Real Vehicles (Cars, Bikes, Trucks)
 
